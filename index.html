@@ -845,7 +845,7 @@ PrintNoNull(current); // OK: Null is checked before method call</code></pre></di
 val data = DataPoint(1, 22.1, DataPoint(2, 22.8))
 
 val result = data.child?.child?.
-            let { toFahrenheit(it.celsius) } ?: Double.MIN_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>public class DataPoint
+            let { toFahrenheit(it.celsius) } ?: -Double.MAX_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>public class DataPoint
 {
     public int Id { get; set; }
     public double Celsius { get; set; }
@@ -863,8 +863,8 @@ var result = data.Child?.Child != null
                 ? ToFahrenheit(data.Child.Child.Celsius) 
                 : double.MinValue;</code></pre></div></div></div><div class="case"><div class="name">Elvis Operator / Null Coalescing</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val data = DataPoint(1, 22.1, DataPoint(2, 22.8))
 
-val result = data.child?.child?.celsius ?: Double.MIN_VALUE
-// Double.MIN_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var data = new DataPoint 
+val result = data.child?.child?.celsius ?: -Double.MAX_VALUE
+// -Double.MAX_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var data = new DataPoint 
 { 
     Id = 1, 
     Celsius = 22.1, 
@@ -877,7 +877,7 @@ var result = data.Child?.Child?.Celsius ?? double.MinValue;
 val data = DataPoint(1, 22.1, DataPoint(2, 22.8))
 
 val result = data.child?.child?.
-            let { toFahrenheit(it.celsius) } ?: Double.MIN_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// Generic helper method that will return boolean and set output
+            let { toFahrenheit(it.celsius) } ?: -Double.MAX_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// Generic helper method that will return boolean and set output
 bool GetValue&lt;T>(T input, out T output)
 {
     output = input;
