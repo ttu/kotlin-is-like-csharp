@@ -98,38 +98,38 @@ body * {
     font-weight: 300;
     letter-spacing: 0.05em;
 }
-</style><script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.11.0/highlight.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.11.0/languages/kotlin.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.11.0/languages/cs.min.js"></script><script>hljs.initHighlightingOnLoad();</script></head><body><a target="_blank" href="https://github.com/ttu/kotlin-is-like-csharp"><img id="fork-me" src="https://github.blog/wp-content/uploads/2008/12/forkme_right_red_aa0000.png?resize=149%2C149"></a><div id="note">Kotlin is like C#</div><div class="disclaimer">Compare the syntax of Kotlin vs C#. Don't take language likeness comparison too seriously.</div><div class="disclaimer">Fixes, improvements and additions are welcome. Open an issue or a pull request.</div><div class="section"><div class="title">BASICS</div><div class="case"><div class="name">Hello World</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>println("Hello, world!")
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>public void Main() 
+</style><script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.11.0/highlight.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.11.0/languages/kotlin.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.11.0/languages/cs.min.js"></script><script>hljs.initHighlightingOnLoad();</script></head><body><a target="_blank" href="https://github.com/ttu/kotlin-is-like-csharp"><img id="fork-me" src="https://github.blog/wp-content/uploads/2008/12/forkme_right_red_aa0000.png?resize=149%2C149"></a><div id="note">Kotlin is like C#</div><div class="disclaimer">Compare the syntax of Kotlin vs C#. Don't take language likeness comparison too seriously.</div><div class="disclaimer">Fixes, improvements and additions are welcome. Open an issue or a pull request.</div><div class="section"><div class="title">BASICS</div><div class="case"><div class="name">Hello World</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">println("Hello, world!")
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">public void Main() 
 {
     Console.WriteLine("Hello, world!");
 }
 
 // C# 9 supports top-level statements
-Console.WriteLine("Hello, world!");</code></pre></div></div></div><div class="case"><div class="name">Variables and Constants</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>var myVariable = 42
+Console.WriteLine("Hello, world!");</code></pre></div></div></div><div class="case"><div class="name">Variables and Constants</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">var myVariable = 42
 myVariable = 50
 
 val myConstant = 42
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var myVariable = 42;
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var myVariable = 42;
 myVariable = 50;
 
 // C# doesn't have local runtime constants
-</code></pre></div></div></div><div class="case"><div class="name">Explicit Types</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val explicitDouble: Double = 70.0
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>double explicitDouble = 70.0;
-</code></pre></div></div></div><div class="case"><div class="name">Type Coercion</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val label = "The width is "
+</code></pre></div></div></div><div class="case"><div class="name">Explicit Types</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val explicitDouble: Double = 70.0
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">double explicitDouble = 70.0;
+</code></pre></div></div></div><div class="case"><div class="name">Type Coercion</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val label = "The width is "
 val width = 94
 val widthLabel = label + width
-// The width is 94</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var label = "The width is ";
+// The width is 94</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var label = "The width is ";
 var width = 94;
 var widthLabel = label + width;
-// The width is 94</code></pre></div></div></div><div class="case"><div class="name">Compile Time Constants</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>const val SYSTEM_DEPRECATED: String = "System is deprecated"</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>const string SYSTEM_DEPRECATED = "System is deprecated";</code></pre></div></div></div><div class="case"><div class="name">String Interpolation</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val apples = 3
+// The width is 94</code></pre></div></div></div><div class="case"><div class="name">Compile Time Constants</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">const val SYSTEM_DEPRECATED: String = "System is deprecated"</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">const string SYSTEM_DEPRECATED = "System is deprecated";</code></pre></div></div></div><div class="case"><div class="name">String Interpolation</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val apples = 3
 val oranges = 5
 val fruitSummary = "I have ${apples + oranges} " +
                    "pieces of fruit."
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var apples = 3;
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var apples = 3;
 var oranges = 5;
 var fruitSummary = $"I have {apples + oranges} " +
                    "pieces of fruit.";
-</code></pre></div></div></div><div class="case"><div class="name">If Expression / Statement</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val age = 42
+</code></pre></div></div></div><div class="case"><div class="name">If Expression / Statement</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val age = 42
 
 if (age &lt; 10) {
     println("You're too young to watch this movie")
@@ -137,7 +137,7 @@ if (age &lt; 10) {
     println("You can watch this movie with a parent")
 } else {
     println("You can watch this movie")
-}</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var age = 42;
+}</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var age = 42;
 
 if (age &lt; 10) 
 {
@@ -150,53 +150,53 @@ else if (age &lt; 13)
 else 
 {
     Console.WriteLine("You can watch this movie");
-}</code></pre></div></div></div><div class="case"><div class="name">Conditionals</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// if is an expression, so ternary operation not needed
+}</code></pre></div></div></div><div class="case"><div class="name">Conditionals</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">// if is an expression, so ternary operation not needed
 val loaded = true
 val status = if (loaded) "Ready" else "Loading..."
-// "Ready</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var loaded = true;
+// "Ready</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var loaded = true;
 var status = loaded ? "Ready" : "Loading...";
-// "Ready</code></pre></div></div></div></div><div class="section"><div class="title">FUNCTIONS</div><div class="case"><div class="name">Functions</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun greet(name: String, day: String): String {
+// "Ready</code></pre></div></div></div></div><div class="section"><div class="title">FUNCTIONS</div><div class="case"><div class="name">Functions</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">fun greet(name: String, day: String): String {
     return "Hello $name, today is $day."
 }
 
 val text = greet("Bob", "Tuesday")
-// Hello Bob, today is Tuesday.</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>string Greet(string name, string day)
+// Hello Bob, today is Tuesday.</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">string Greet(string name, string day)
 {
     return $"Hello {name}, today is {day}.";
 }
 
 var text = Greet("Bob", "Tuesday");
-// Hello Bob, today is Tuesday</code></pre></div></div></div><div class="case"><div class="name">Single Expression Functions</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// Single expression functions can be without braces and return type
+// Hello Bob, today is Tuesday</code></pre></div></div></div><div class="case"><div class="name">Single Expression Functions</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">// Single expression functions can be without braces and return type
 fun double(value: Int) = value * 2
 
 val result = double(4)
-// 8</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// Single expression functions can be without braces
+// 8</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">// Single expression functions can be without braces
 int Double(int value) => value * 2;
 
 var result = Double(4);
-// 8</code></pre></div></div></div><div class="case"><div class="name">Named Arguments</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun area(width: Int, height: Int) = width * height
+// 8</code></pre></div></div></div><div class="case"><div class="name">Named Arguments</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">fun area(width: Int, height: Int) = width * height
 var result = area(width = 2, height = 3)
 
 // This is also possible with named arguments
 result = area(2, height = 2)
 result = area(height = 3, width = 2)
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>int Area(int width, int height) => width * height;
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">int Area(int width, int height) => width * height;
 var result = Area(width: 2, height: 3);
 
 // This is also possible with named arguments
 result = Area(2, height: 2);
-result = Area(height: 3, width: 2);</code></pre></div></div></div><div class="case"><div class="name">Default Arguments</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun displayGreeting(message: String, name: String = "Guest") {
+result = Area(height: 3, width: 2);</code></pre></div></div></div><div class="case"><div class="name">Default Arguments</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">fun displayGreeting(message: String, name: String = "Guest") {
     println("Hello $name, $message")
 }
 
 displayGreeting("welcome!")
-// Hello Guest, welcome!</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>void DisplayGreeting(string message, string name = "Guest") 
+// Hello Guest, welcome!</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">void DisplayGreeting(string message, string name = "Guest") 
 {
     Console.WriteLine($"Hello {name}, {message}");
 }
 
 DisplayGreeting("welcome!");
-// Hello Guest, welcome!</code></pre></div></div></div><div class="case"><div class="name">Variable Number of Arguments</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun sumOf(vararg numbers: Int): Int {
+// Hello Guest, welcome!</code></pre></div></div></div><div class="case"><div class="name">Variable Number of Arguments</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">fun sumOf(vararg numbers: Int): Int {
     var sum = 0
     for (number in numbers) {
         sum += number
@@ -208,7 +208,7 @@ val sum = sumOf(42, 597, 12)
 
 // sumOf() can also be written in a shorter way:
 fun sumOf(vararg numbers: Int) = numbers.sum()
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>int SumOf(params int[] numbers)
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">int SumOf(params int[] numbers)
 {
     var sum = 0;
     foreach (var number in numbers) 
@@ -219,7 +219,7 @@ fun sumOf(vararg numbers: Int) = numbers.sum()
 var sum = SumOf(42, 597, 12);
 
 // SumOf() can also be written in a shorter way:
-int SumOf(params int[] numbers) => numbers.Sum();</code></pre></div></div></div><div class="case"><div class="name">Lambdas</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun containsEven(numbers: List&lt;Int>) = numbers.any { it % 2 == 0 }</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>bool ContainsEven(List&lt;int> numbers) => numbers.Any(e => e % 2 == 0);</code></pre></div></div></div><div class="case"><div class="name">Higher-Order Functions - Return a Function</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun makeIncrementer(): (Int) -> Int {
+int SumOf(params int[] numbers) => numbers.Sum();</code></pre></div></div></div><div class="case"><div class="name">Lambdas</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">fun containsEven(numbers: List&lt;Int>) = numbers.any { it % 2 == 0 }</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">bool ContainsEven(List&lt;int> numbers) => numbers.Any(e => e % 2 == 0);</code></pre></div></div></div><div class="case"><div class="name">Higher-Order Functions - Return a Function</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">fun makeIncrementer(): (Int) -> Int {
     val addOne = fun(number: Int): Int {
         return 1 + number
     }
@@ -231,7 +231,7 @@ val result = increment(7)
 
 // makeIncrementer can also be written in a shorter way:
 fun makeIncrementer() = fun(number: Int) = 1 + number
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>Func&lt;int, int> MakeIncrementer()
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">Func&lt;int, int> MakeIncrementer()
 {
     int addOne(int number) => 1 + number;
     return addOne;
@@ -242,45 +242,45 @@ var result = increment(7);
 
 // MakeIncrementer can also be written in a shorter way:
 Func&lt;int, int> MakeIncrementer() => i => 1 + i;
-</code></pre></div></div></div><div class="case"><div class="name">HOF - Function as Parameter</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun transform(initial: String, f: (String) -> String) = f(initial)
+</code></pre></div></div></div><div class="case"><div class="name">HOF - Function as Parameter</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">fun transform(initial: String, f: (String) -> String) = f(initial)
 
 val result = transform("hello", { x -> x.toUpperCase() })
 // HELLO
 
 // Trailing lambda can be placed outside the parentheses
-val result2 = transform("hello") { x -> x.toUpperCase() }</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>string Transform(string initial, Func&lt;string, string> f) => f(initial);
+val result2 = transform("hello") { x -> x.toUpperCase() }</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">string Transform(string initial, Func&lt;string, string> f) => f(initial);
 
 var result = Transform("hello", x => x.ToUpper());
-// HELLO</code></pre></div></div></div><div class="case"><div class="name">Tuple Return</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// Kotlin doesn't have tuples, use data classes
+// HELLO</code></pre></div></div></div><div class="case"><div class="name">Tuple Return</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">// Kotlin doesn't have tuples, use data classes
 data class GasPrices(val a: Double, val b: Double, val c: Double)
 
 fun getGasPrices() = GasPrices(3.59, 3.69, 3.79)
 
 val prices = getGasPrices();
 
-val (a, b, c) = getGasPrices();</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>(double a, double b, double c) GetGasPrices() => (3.59, 3.69, 3.79);
+val (a, b, c) = getGasPrices();</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">(double a, double b, double c) GetGasPrices() => (3.59, 3.69, 3.79);
 
 var result = GetGasPrices();
 
-var (a, b, c) = GetGasPrices();</code></pre></div></div></div></div><div class="section"><div class="title">COLLECTIONS</div><div class="case"><div class="name">Arrays</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val shoppingList = arrayOf("catfish", "water",
+var (a, b, c) = GetGasPrices();</code></pre></div></div></div></div><div class="section"><div class="title">COLLECTIONS</div><div class="case"><div class="name">Arrays</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val shoppingList = arrayOf("catfish", "water",
     "tulips", "blue paint")
 shoppingList[1] = "bottle of water"
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var shoppingList = new[] { "catfish", "water",
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var shoppingList = new[] { "catfish", "water",
     "tulips", "blue paint" };
-shoppingList[1] = "bottle of water";</code></pre></div></div></div><div class="case"><div class="name">Lists</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val shoppingList = listOf("catfish", "water",
+shoppingList[1] = "bottle of water";</code></pre></div></div></div><div class="case"><div class="name">Lists</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val shoppingList = listOf("catfish", "water",
     "tulips", "blue paint")
 
 val shoppingListMutable = mutableListOf("catfish", "water",
     "tulips", "blue paint")
 shoppingListMutable[1] = "bottle of water"
 shoppingListMutable.add("bucket")
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>IReadOnlyList&lt;string> shoppingList = new List&lt;string> { "catfish", 
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">IReadOnlyList&lt;string> shoppingList = new List&lt;string> { "catfish", 
                     "water", "tulips", "blue paint" };
 
 var shoppingListMutable = new List&lt;string> { "catfish", "water",
         "tulips", "blue paint" };
 shoppingListMutable[1] = "bottle of water";
-shoppingListMutable.Add("bucket");</code></pre></div></div></div><div class="case"><div class="name">Maps / Dictionaries</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val occupations = mapOf(
+shoppingListMutable.Add("bucket");</code></pre></div></div></div><div class="case"><div class="name">Maps / Dictionaries</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val occupations = mapOf(
     "Malcolm" to "Captain",
     "Kaylee" to "Mechanic"
 )
@@ -291,7 +291,7 @@ val occupationsMutable = mutableMapOf(
 )
 occupationsMutable["Jayne"] = "Public Relations"
 occupationsMutable.put("Rick", "Navigation")
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>IReadOnlyDictionary&lt;string,string> occupations = 
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">IReadOnlyDictionary&lt;string,string> occupations = 
                         new Dictionary&lt;string, string>
 {
     ["Malcolm"] = "Captain",
@@ -305,15 +305,15 @@ var occupationsMutable = new Dictionary&lt;string, string>
 };
 occupationsMutable["Jayne"] = "Public Relations";
 occupationsMutable.Add("Rick", "Navigation");
-</code></pre></div></div></div><div class="case"><div class="name">Empty Collections</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val emptyList = mutableListOf&lt;String>()
+</code></pre></div></div></div><div class="case"><div class="name">Empty Collections</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val emptyList = mutableListOf&lt;String>()
 val emptyMap = mutableMapOf&lt;String, Float>()
 
 // read-only empty list
-val empty = emptyList&lt;String>()</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var emptyList = new List&lt;string>();
+val empty = emptyList&lt;String>()</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var emptyList = new List&lt;string>();
 var emptyDictionary = new Dictionary&lt;string, float>();
 
 // read-only empty list
-var empty = Enumerable.Empty&lt;string>();</code></pre></div></div></div><div class="case"><div class="name">ForEach</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val names = arrayOf("Anna", "Alex", "Brian", "Jack")
+var empty = Enumerable.Empty&lt;string>();</code></pre></div></div></div><div class="case"><div class="name">ForEach</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val names = arrayOf("Anna", "Alex", "Brian", "Jack")
 
 for (name in names) {
     println("Person is called $name")
@@ -324,7 +324,7 @@ names.forEach { println("Person is called $it") }
 // Person is called Anna
 // Person is called Alex
 // Person is called Brian
-// Person is called Jack</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var names = new List&lt;string> { "Anna", "Alex", "Brian", "Jack" };
+// Person is called Jack</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var names = new List&lt;string> { "Anna", "Alex", "Brian", "Jack" };
 
 foreach (var name in names)
 {
@@ -336,7 +336,7 @@ names.ForEach(name => Console.WriteLine($"Person is called {name}"));
 // Person is called Anna
 // Person is called Alex
 // Person is called Brian
-// Person is called Jack</code></pre></div></div></div><div class="case"><div class="name">Range Operator</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val names = arrayOf("Anna", "Alex", "Brian", "Jack")
+// Person is called Jack</code></pre></div></div></div><div class="case"><div class="name">Range Operator</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val names = arrayOf("Anna", "Alex", "Brian", "Jack")
 val count = names.count()
 
 for (i in 0..&lt;count) {
@@ -346,7 +346,7 @@ for (i in 0..&lt;count) {
 // Person 2 is called Alex
 // Person 3 is called Brian
 // Person 4 is called Jack
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var names = new[] { "Anna", "Alex", "Brian", "Jack" };
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var names = new[] { "Anna", "Alex", "Brian", "Jack" };
 var count = names.Count();
 
 foreach (var i in Enumerable.Range(0, count))
@@ -357,7 +357,7 @@ foreach (var i in Enumerable.Range(0, count))
 // Person 2 is called Alex
 // Person 3 is called Brian
 // Person 4 is called Jack
-</code></pre></div></div></div><div class="case"><div class="name">Inclusive Range Operator</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>for (index in 1..5) {
+</code></pre></div></div></div><div class="case"><div class="name">Inclusive Range Operator</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">for (index in 1..5) {
     println("$index times 5 is ${index * 5}")
 }
 // 1 times 5 is 5
@@ -365,7 +365,7 @@ foreach (var i in Enumerable.Range(0, count))
 // 3 times 5 is 15
 // 4 times 5 is 20
 // 5 times 5 is 25
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>foreach (var index in Enumerable.Range(1, 5))
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">foreach (var index in Enumerable.Range(1, 5))
 {
     Console.WriteLine($"{index} times 5 is {index * 5}");
 }
@@ -374,7 +374,7 @@ foreach (var i in Enumerable.Range(0, count))
 // 3 times 5 is 15
 // 4 times 5 is 20
 // 5 times 5 is 25
-</code></pre></div></div></div><div class="case"><div class="name">Collection Range and Index</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val names = arrayOf("Anna", "Alex", "Brian", "Jill", "Jack")
+</code></pre></div></div></div><div class="case"><div class="name">Collection Range and Index</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val names = arrayOf("Anna", "Alex", "Brian", "Jill", "Jack")
 val count = names.count()
 
 for (name in names.slice(1..&lt;count - 1)) {
@@ -382,7 +382,7 @@ for (name in names.slice(1..&lt;count - 1)) {
 }
 // Person is called Alex
 // Person is called Brian
-// Person is called Jill</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var names = new[] { "Anna", "Alex", "Brian", "Jill", "Jack" };
+// Person is called Jill</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var names = new[] { "Anna", "Alex", "Brian", "Jill", "Jack" };
 
 foreach (var name in names[1..^1])
 {
@@ -391,14 +391,14 @@ foreach (var name in names[1..^1])
 // Person is called Alex
 // Person is called Brian
 // Person is called Jill
-</code></pre></div></div></div></div><div class="section"><div class="title">COLLECTION OPERATIONS / LINQ</div><div class="case"><div class="name">Map</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val numbers = listOf(20, 19, 7, 12)
+</code></pre></div></div></div></div><div class="section"><div class="title">COLLECTION OPERATIONS / LINQ</div><div class="case"><div class="name">Map</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val numbers = listOf(20, 19, 7, 12)
 val multiplied = numbers.map { 3 * it }
 // [ 60, 57, 21, 36 ]
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var numbers = new[] { 20, 19, 7, 12 };
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var numbers = new[] { 20, 19, 7, 12 };
 var multiplied = numbers.Select(e => 3 * e);
-// [ 60, 57, 21, 36 ]</code></pre></div></div></div><div class="case"><div class="name">Sort</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val ordered = listOf(1, 5, 3, 12, 2).sorted()
-// [ 1, 2, 3, 5, 12 ]</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var ordered = new[] { 1, 5, 3, 12, 2 }.OrderBy(i => i);
-// [ 1, 2, 3, 5, 12 ]</code></pre></div></div></div><div class="case"><div class="name">Filter / GroupBy / Average</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val data = listOf(
+// [ 60, 57, 21, 36 ]</code></pre></div></div></div><div class="case"><div class="name">Sort</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val ordered = listOf(1, 5, 3, 12, 2).sorted()
+// [ 1, 2, 3, 5, 12 ]</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var ordered = new[] { 1, 5, 3, 12, 2 }.OrderBy(i => i);
+// [ 1, 2, 3, 5, 12 ]</code></pre></div></div></div><div class="case"><div class="name">Filter / GroupBy / Average</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val data = listOf(
     SensorData(1, "A", 2.89),
     SensorData(2, "B", 12.01),
     SensorData(3, "B", 11.89),
@@ -412,7 +412,7 @@ val avgs = data
     .map { Location(it.key, it.value.map(SensorData::value).average()) }
     
 // (location=A, value=3.0)
-// (location=B, value=11.95)</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var data = new List&lt;SensorData> 
+// (location=B, value=11.95)</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var data = new List&lt;SensorData> 
 {
     new SensorData { Id = 1, Location = "A", Value = 2.89 },
     new SensorData { Id = 2, Location = "B", Value = 12.01 },
@@ -429,7 +429,7 @@ var avgs = data
                     Value = g.Average(e => e.Value) });
 
 // { Location = A, Value = 3.0 }
-// { Location = B, Value = 11.95 }</code></pre></div></div></div><div class="case"><div class="name">Sequences</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// Sequence is lazy
+// { Location = B, Value = 11.95 }</code></pre></div></div></div><div class="case"><div class="name">Sequences</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">// Sequence is lazy
 val seq = sequenceOf(1, 2, 3, 4)
     .filter { println("Filter $it, "); it % 2 == 1 }
     .map { println("Map $it, "); it * 2 }
@@ -454,7 +454,7 @@ val items2 = listOf(1, 2, 3, 4)
 // Filter 3,
 // Filter 4,
 // Map 1,
-// Map 3,</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// LINQ is lazy, so no need to use other collection types
+// Map 3,</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">// LINQ is lazy, so no need to use other collection types
 var query = new List&lt;int> { 1, 2, 3, 4 }
         .Where(i =>
         {
@@ -474,24 +474,24 @@ var items = query.ToList();
 //Filter 2,
 //Filter 3,
 //Map 3,
-//Filter 4,</code></pre></div></div></div></div><div class="section"><div class="title">CLASSES</div><div class="case"><div class="name">Declaration</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>class Shape {
+//Filter 4,</code></pre></div></div></div></div><div class="section"><div class="title">CLASSES</div><div class="case"><div class="name">Declaration</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">class Shape {
     var numberOfSides = 0
     fun simpleDescription() =
         "A shape with $numberOfSides sides."
 }
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>class Shape 
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">class Shape 
 {
     public int NumberOfSides { get; set; }
     public string SimpleDescription() => 
         $"A shape with {NumberOfSides} sides.";
 }
-</code></pre></div></div></div><div class="case"><div class="name">Usage</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>var shape = Shape()
+</code></pre></div></div></div><div class="case"><div class="name">Usage</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">var shape = Shape()
 shape.numberOfSides = 7
 var shapeDescription = shape.simpleDescription()
-// A shape with 7 sides.</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var shape = new Shape();
+// A shape with 7 sides.</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var shape = new Shape();
 shape.NumberOfSides = 7;
 var shapeDescription = shape.SimpleDescription();
-// A shape with 7 sides.</code></pre></div></div></div><div class="case"><div class="name">Subclass</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>open class NamedShape(val name: String) {
+// A shape with 7 sides.</code></pre></div></div></div><div class="case"><div class="name">Subclass</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">open class NamedShape(val name: String) {
     var numberOfSides = 0
 
     open fun simpleDescription() =
@@ -513,7 +513,7 @@ class Square(var sideLength: Double, name: String) :
 val square = Square(5.2, "My square")
 val area = square.area()
 val desc = square.simpleDescription()
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>class NamedShape
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">class NamedShape
 {
     private readonly string _name;
 
@@ -544,13 +544,13 @@ class Square: NamedShape
 var square = new Square(5.2, "My square");
 var area = square.Area();
 var desc = square.SimpleDescription();
-</code></pre></div></div></div><div class="case"><div class="name">Data Class / Record</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>data class Customer(var id: Long, var name: String)
+</code></pre></div></div></div><div class="case"><div class="name">Data Class / Record</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">data class Customer(var id: Long, var name: String)
 
 val customer = Customer(1, "Sachin")
 
 val name = customer.name
 customer.id = 2
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// Pre C# 9 doesn't have data classes
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">// Pre C# 9 doesn't have data classes
 public class Customer
 {
     public int Id { get; set; }
@@ -569,13 +569,13 @@ public record Customer
 {
     public int Id { get; set; }
     public string Name { get; set; }
-}</code></pre></div></div></div><div class="case"><div class="name">Immutable Data Class / Record</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>data class Customer(val id: Long, val name: String)
+}</code></pre></div></div></div><div class="case"><div class="name">Immutable Data Class / Record</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">data class Customer(val id: Long, val name: String)
 
 val customer = Customer(1, "Sachin")
 
 val name = customer.name
 customer.id = 2 // Error
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// C# 9 immutable records can be created with positional parameters
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">// C# 9 immutable records can be created with positional parameters
 public record Customer(int Id, string Name);
 
 Customer customer = new(1, "Sachin");
@@ -603,7 +603,7 @@ public class Customer
 var customer = new Customer(1, "Sachin");
 
 var name = customer.Name;
-customer.Id = 2 // Error</code></pre></div></div></div><div class="case"><div class="name">Extensions / Extension Methods</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun MutableList&lt;Int>.swap(idx1: Int, idx2: Int) {
+customer.Id = 2 // Error</code></pre></div></div></div><div class="case"><div class="name">Extensions / Extension Methods</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">fun MutableList&lt;Int>.swap(idx1: Int, idx2: Int) {
     val tmp = this[idx1]
     this[idx1] = this[idx2]
     this[idx2] = tmp
@@ -611,7 +611,7 @@ customer.Id = 2 // Error</code></pre></div></div></div><div class="case"><div cl
 
 val list = mutableListOf(1, 5, 3)
 list.swap(0, 2)
-// [ 3, 5, 1 ]</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>public static class Extensions 
+// [ 3, 5, 1 ]</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">public static class Extensions 
 {
     public static void Swap(this List&lt;int> list, int idx1, int idx2)
     {
@@ -624,7 +624,7 @@ list.swap(0, 2)
 var list = new List&lt;int> { 1, 5, 3 };
 list.Swap(0, 2);
 // [ 3, 5, 1 ]
-</code></pre></div></div></div><div class="case"><div class="name">Interfaces</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>interface Nameable {
+</code></pre></div></div></div><div class="case"><div class="name">Interfaces</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">interface Nameable {
     fun name(): String
 }
 
@@ -635,7 +635,7 @@ fun &lt;T: Nameable> genericFunction(x: T) {
 class Person : Nameable {
     override fun name() = "Person A"
 }
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>interface INameable 
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">interface INameable 
 {
     string Name();
 }
@@ -648,7 +648,7 @@ void GenericMethod&lt;T>(T x) where T : INameable
 class Person : INameable
 {
     public string Name() => "Person A";
-}</code></pre></div></div></div></div><div class="section"><div class="title">TYPES</div><div class="case"><div class="name">Checking Type</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>var movieCount = 0
+}</code></pre></div></div></div></div><div class="section"><div class="title">TYPES</div><div class="case"><div class="name">Checking Type</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">var movieCount = 0
 var songCount = 0
 
 for (item in library) {
@@ -658,7 +658,7 @@ for (item in library) {
         ++songCount
     }
 }
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var movieCount = 0;
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var movieCount = 0;
 var songCount = 0;
 
 foreach (var item in library) 
@@ -668,26 +668,26 @@ foreach (var item in library)
     else if (item is Song)
         ++songCount;
 }
-</code></pre></div></div></div><div class="case"><div class="name">Casting</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// Unsafe (throw exception)
+</code></pre></div></div></div><div class="case"><div class="name">Casting</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">// Unsafe (throw exception)
 val circle: Circle = shape as Circle
 
 // Safe (return null)
 val circle: Circle? = shape as Circle?
 
-val circle: Circle? = shape as? Circle</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// Unsafe (throw exception)
+val circle: Circle? = shape as? Circle</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">// Unsafe (throw exception)
 var circle = (Circle)shape;
 
 // Safe (return null)
 var circle = shape as Circle;
 
 // If Nullable reference types enabled (optional feature)
-Circle? circle = shape as Circle;</code></pre></div></div></div><div class="case"><div class="name">Smart Cast</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>for (current in library) {
+Circle? circle = shape as Circle;</code></pre></div></div></div><div class="case"><div class="name">Smart Cast</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">for (current in library) {
     if (current is Movie) {
         println("Movie: '${current.name}', " +
 	    "dir: ${current.director}")
     }
 }
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>foreach (var current in library)
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">foreach (var current in library)
 {
     if (current is Movie movie)
     {
@@ -695,7 +695,7 @@ Circle? circle = shape as Circle;</code></pre></div></div></div><div class="case
 	    $"dir: {movie.Director}");
     }
 }
-</code></pre></div></div></div></div><div class="section"><div class="title">EXCEPTIONS</div><div class="case"><div class="name">Exception Handling</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>try {
+</code></pre></div></div></div></div><div class="section"><div class="title">EXCEPTIONS</div><div class="case"><div class="name">Exception Handling</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">try {
     // some code
 }
 catch (e: SomeException) {
@@ -710,7 +710,7 @@ catch (e: Exception) {
 }
 finally {
     // optional finally block
-}</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>try 
+}</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">try 
 {
     // Some code
 }
@@ -729,12 +729,12 @@ catch (Exception e)
 finally 
 {
     // Optional finally block
-}</code></pre></div></div></div><div class="case"><div class="name">Exception Expression</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// try is an expression, i.e., it may have a return value
+}</code></pre></div></div></div><div class="case"><div class="name">Exception Expression</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">// try is an expression, i.e., it may have a return value
 val a: Int? = try { input.toInt() } 
-              catch (e: NumberFormatException) { null }</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// try is not an expression
+              catch (e: NumberFormatException) { null }</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">// try is not an expression
 int? a;
 try { a = int.Parse(input); }
-catch { a = null; }</code></pre></div></div></div></div><div class="section"><div class="title">PATTERN MATCHING</div><div class="case"><div class="name">When / Switch Expression</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val nb = 42
+catch { a = null; }</code></pre></div></div></div></div><div class="section"><div class="title">PATTERN MATCHING</div><div class="case"><div class="name">When / Switch Expression</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val nb = 42
 val text = when (nb) {
     in 0..7, 8, 9 -> "single digit"
     10 -> "double digits"
@@ -742,7 +742,7 @@ val text = when (nb) {
     in 100..999 -> "triple digits"
     else -> "four or more digits"
 }
-// double digits</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// Pre C# 9
+// double digits</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">// Pre C# 9
 var nb = 42;
 var text = nb switch
 {
@@ -762,9 +762,9 @@ var text = nb switch
     &lt; 1000 => "triple digits",
     _ => "for or more digits",
 };
-// double digits</code></pre></div></div></div><div class="case"><div class="name">Is Expression / When Clause / Property Pattern</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// Not supported yet
+// double digits</code></pre></div></div></div><div class="case"><div class="name">Is Expression / When Clause / Property Pattern</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">// Not supported yet
 // https://youtrack.jetbrains.com/issue/KT-20004
-// http://openjdk.java.net/jeps/305</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var result = item switch
+// http://openjdk.java.net/jeps/305</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var result = item switch
 {
     Square s => Handle(s),
     Circle { Radius: &lt; 10 } c => HandleUnder10(c),
@@ -781,7 +781,7 @@ else if (item is Circle { Radius: &lt; 10 })
 else if (item is Circle { Radius: 20 })
 { }
 else if (item is Circle ci)
-{ }</code></pre></div></div></div></div><div class="section"><div class="title">NULL</div><div class="case"><div class="name">Nullable Types</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>data class Measurement(val celsius: Double)
+{ }</code></pre></div></div></div></div><div class="section"><div class="title">NULL</div><div class="case"><div class="name">Nullable Types</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">data class Measurement(val celsius: Double)
 
 val data: Measurement = null // Error: can't be null
 val data: Measurement? = null // Ok: can be null
@@ -807,7 +807,7 @@ if (current == null)
     return
 
 printNoNull(current)
-</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// Nullable reference types are optional feature in C#
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">// Nullable reference types are optional feature in C#
 
 public class Measurement 
 { 
@@ -839,13 +839,13 @@ PrintMayBeNull(current); // No need for check as method accepts nulls
 if (current == null)
     return; 
 
-PrintNoNull(current); // OK: Null is checked before method call</code></pre></div></div></div><div class="case"><div class="name">Null Conditional</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>data class DataPoint(val id: Int, val celsius: Double, 
+PrintNoNull(current); // OK: Null is checked before method call</code></pre></div></div></div><div class="case"><div class="name">Null Conditional</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">data class DataPoint(val id: Int, val celsius: Double, 
     val child: DataPoint? = null)
 
 val data = DataPoint(1, 22.1, DataPoint(2, 22.8))
 
 val result = data.child?.child?.
-            let { toFahrenheit(it.celsius) } ?: Double.MIN_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>public class DataPoint
+            let { toFahrenheit(it.celsius) } ?: Double.MIN_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">public class DataPoint
 {
     public int Id { get; set; }
     public double Celsius { get; set; }
@@ -861,10 +861,10 @@ var data = new DataPoint
 
 var result = data.Child?.Child != null
                 ? ToFahrenheit(data.Child.Child.Celsius) 
-                : double.MinValue;</code></pre></div></div></div><div class="case"><div class="name">Elvis Operator / Null Coalescing</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val data = DataPoint(1, 22.1, DataPoint(2, 22.8))
+                : double.MinValue;</code></pre></div></div></div><div class="case"><div class="name">Elvis Operator / Null Coalescing</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">val data = DataPoint(1, 22.1, DataPoint(2, 22.8))
 
 val result = data.child?.child?.celsius ?: Double.MIN_VALUE
-// Double.MIN_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var data = new DataPoint 
+// Double.MIN_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var data = new DataPoint 
 { 
     Id = 1, 
     Celsius = 22.1, 
@@ -872,12 +872,12 @@ val result = data.child?.child?.celsius ?: Double.MIN_VALUE
 };
 
 var result = data.Child?.Child?.Celsius ?? double.MinValue;
-// double.MinValue</code></pre></div></div></div><div class="case"><div class="name">Generics, Out and Conditional</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// Use .let and forget weird helper methods
+// double.MinValue</code></pre></div></div></div><div class="case"><div class="name">Generics, Out and Conditional</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">// Use .let and forget weird helper methods
 
 val data = DataPoint(1, 22.1, DataPoint(2, 22.8))
 
 val result = data.child?.child?.
-            let { toFahrenheit(it.celsius) } ?: Double.MIN_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// Generic helper method that will return boolean and set output
+            let { toFahrenheit(it.celsius) } ?: Double.MIN_VALUE</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">// Generic helper method that will return boolean and set output
 bool GetValue&lt;T>(T input, out T output)
 {
     output = input;
@@ -901,7 +901,7 @@ var text = GetValue(set, out var output) ? output : "Not set";
 string notSet = null;
 var text = GetValue(notSet, out var output) ? output : "Not set";
 // "Not set"
-</code></pre></div></div></div></div><div class="section"><div class="title">JSON / DYNAMIC</div><div class="case"><div class="name">Dynamic</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// The dynamic type is not supported in code targeting the JVM
+</code></pre></div></div></div></div><div class="section"><div class="title">JSON / DYNAMIC</div><div class="case"><div class="name">Dynamic</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">// The dynamic type is not supported in code targeting the JVM
 // https://kotlinlang.org/docs/reference/dynamic-type.html
 
 // JSON example with data classes
@@ -922,7 +922,7 @@ val name = users.first().work.name
 val fromNy = users
               .filter { it.work.location == "NY" }
               .map { it.id }
-// [A, C]</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>/* with dynamic, type is not known until runtime */
+// [A, C]</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">/* with dynamic, type is not known until runtime */
 
 var json = @"[
   { 'id': 'A', 'work': { 'name': 'ACME 2', 'location': 'NY' } },
@@ -938,7 +938,7 @@ var name = users.First().work.name;
 var fromNY = users
               .Where(e => e.work.location == "NY")
               .Select(e => e.id);
-// [A, C]</code></pre></div></div></div></div><div class="section"><div class="title">COROUTINES / TASKS</div><div class="case"><div class="name">Async / Await</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>data class Stats(val full_name: String, val stargazers_count: Int = -1, val forks: Int = -1)
+// [A, C]</code></pre></div></div></div></div><div class="section"><div class="title">COROUTINES / TASKS</div><div class="case"><div class="name">Async / Await</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">data class Stats(val full_name: String, val stargazers_count: Int = -1, val forks: Int = -1)
 
 val mapper = jacksonObjectMapper().configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false)
 
@@ -956,7 +956,7 @@ val asyncRequests = repos.map { repo ->
 runBlocking {
     val results = asyncRequests.map { it.await() }
     results.forEach{ println("${it.full_name} : ${it.stargazers_count} - ${it.forks}") }
-}</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var client = new HttpClient();
+}</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">var client = new HttpClient();
 
 var repos = new [] { "jetbrains/kotlin", "dotnet/csharplang" };
 
