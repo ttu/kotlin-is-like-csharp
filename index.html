@@ -671,9 +671,10 @@ foreach (var item in library)
 </code></pre></div></div></div><div class="case"><div class="name">Casting</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// Unsafe (throw exception)
 val circle: Circle = shape as Circle
 
-// Safe (return null)
+// Unsafe, but allows null
 val circle: Circle? = shape as Circle?
 
+// Safe (return null)
 val circle: Circle? = shape as? Circle</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>// Unsafe (throw exception)
 var circle = (Circle)shape;
 
