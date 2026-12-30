@@ -176,7 +176,7 @@ html
         .card (.lang Kotlin) $ pre.code $ code (@insert ./code/pattern-matching.kt)
         .card (.lang C#) $ pre.code $ code (@insert ./code/pattern-matching.cs)
       .case (.name "Is Expression / When Clause / Property Pattern") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/pattern-matching-2.kt)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/pattern-matching-2.kt)
         .card (.lang C#) $ pre.code $ code (@insert ./code/pattern-matching-2.cs)
 
     .section
