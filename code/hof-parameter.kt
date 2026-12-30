@@ -1,8 +1,7 @@
-fun transform(initial: String, transformer: (String) -> String) = transformer(initial)
+fun transform(initial: String, f: (String) -> String) = f(initial)
 
-// Function reference
-val result = transform("hello", String::uppercase)
-// HELLO
+val result = transform("hello", { x -> "PREFIX_${x.uppercase()}" })
+// PREFIX_HELLO
 
 // Trailing lambda can be placed outside the parentheses
-val result2 = transform("hello") { it.uppercase() }
+val result2 = transform("hello") { "PREFIX_${it.uppercase()}" }
