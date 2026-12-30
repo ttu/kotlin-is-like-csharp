@@ -29,179 +29,179 @@ html
     .section
       .title BASICS
       .case (.name "Hello World") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/hello-world.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/hello-world.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/hello-world.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/hello-world.cs)
       .case (.name "Variables and Constants") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/variables-and-constants.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/variables-and-constants.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/variables-and-constants.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/variables-and-constants.cs)
       .case (.name "Explicit Types") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/explicit-types.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/explicit-types.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/explicit-types.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/explicit-types.cs)
       .case (.name "Type Coercion") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/type-coercion.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/type-coercion.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/type-coercion.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/type-coercion.cs)
       .case (.name "Compile Time Constants") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/compiletime-constants.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/compiletime-constants.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/compiletime-constants.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/compiletime-constants.cs)
       .case (.name "String Interpolation") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/string-interpolation.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/string-interpolation.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/string-interpolation.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/string-interpolation.cs)
       .case (.name "If Expression / Statement") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/if-statement.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/if-statement.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/if-statement.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/if-statement.cs)
       .case (.name "Conditionals") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/conditional.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/conditional.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/conditional.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/conditional.cs)
 
     .section
       .title FUNCTIONS
       .case (.name "Functions") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/functions.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/functions.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/functions.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/functions.cs)
       .case (.name "Single Expression Functions") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/single-expression.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/single-expression.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/single-expression.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/single-expression.cs)
       .case (.name "Named Arguments") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/named-arguments.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/named-arguments.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/named-arguments.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/named-arguments.cs)
       .case (.name "Default Arguments") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/default-arguments.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/default-arguments.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/default-arguments.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/default-arguments.cs)
       .case (.name "Variable Number of Arguments") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/variable-number-of-arguments.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/variable-number-of-arguments.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/variable-number-of-arguments.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/variable-number-of-arguments.cs)
       .case (.name "Lambdas") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/lambda.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/lambda.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/lambda.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/lambda.cs)
       .case (.name "Higher-Order Functions - Return a Function") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/hof-return.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/hof-return.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/hof-return.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/hof-return.cs)
       .case (.name "HOF - Function as Parameter") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/hof-parameter.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/hof-parameter.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/hof-parameter.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/hof-parameter.cs)
       .case (.name "Tuple Return") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/tuple-return.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/tuple-return.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/tuple-return.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/tuple-return.cs)
 
     .section
       .title COLLECTIONS
       .case (.name "Arrays") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/arrays.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/arrays.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/arrays.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/arrays.cs)
       .case (.name "Lists") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/lists.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/lists.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/lists.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/lists.cs)
       .case (.name "Maps / Dictionaries") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/maps.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/maps.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/maps.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/maps.cs)
       .case (.name "Empty Collections") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/empty-collections.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/empty-collections.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/empty-collections.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/empty-collections.cs)
       .case (.name "ForEach") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/foreach.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/foreach.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/foreach.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/foreach.cs)
       .case (.name "Range Operator") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/range-operator.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/range-operator.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/range-operator.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/range-operator.cs)
       .case (.name "Inclusive Range Operator") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/inclusive-range-operator.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/inclusive-range-operator.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/inclusive-range-operator.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/inclusive-range-operator.cs)
       .case (.name "Collection Range and Index") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/range-and-index.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/range-and-index.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/range-and-index.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/range-and-index.cs)
 
     .section
       .title "COLLECTION OPERATIONS / LINQ"
       .case (.name "Map") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/map.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/map.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/map.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/map.cs)
       .case (.name "Sort") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/sort.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/sort.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/sort.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/sort.cs)
       .case (.name "Filter / GroupBy / Average") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/collections.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/collections.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/collections.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/collections.cs)
       .case (.name "Sequences") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/sequence.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/sequence.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/sequence.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/sequence.cs)
 
     .section
       .title CLASSES
       .case (.name "Declaration") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/class-declaration.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/class-declaration.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/class-declaration.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/class-declaration.cs)
       .case (.name "Usage") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/usage.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/usage.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/usage.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/usage.cs)
       .case (.name "Subclass") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/subclass.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/subclass.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/subclass.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/subclass.cs)
       .case (.name "Data Class / Record") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/data-class.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/data-class.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/data-class.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/data-class.cs)
       .case (.name "Immutable Data Class / Record") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/immutable-data-class.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/immutable-data-class.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/immutable-data-class.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/immutable-data-class.cs)
       .case (.name "Extensions / Extension Methods") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/extension-methods.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/extension-methods.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/extension-methods.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/extension-methods.cs)
       .case (.name "Interfaces") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/interface.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/interface.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/interface.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/interface.cs)
 
     .section
       .title TYPES
       .case (.name "Checking Type") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/checking-type.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/checking-type.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/checking-type.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/checking-type.cs)
       .case (.name "Casting") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/casting.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/casting.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/casting.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/casting.cs)
       .case (.name "Smart Cast") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/smart-casting.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/smart-casting.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/smart-casting.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/smart-casting.cs)
 
     .section
       .title EXCEPTIONS
       .case (.name "Exception Handling") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/exceptions.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/exceptions.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/exceptions.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/exceptions.cs)
       .case (.name "Exception Expression") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/exception-expression.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/exception-expression.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/exception-expression.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/exception-expression.cs)
 
     .section
       .title "PATTERN MATCHING"
       .case (.name "When / Switch Expression") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/pattern-matching.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/pattern-matching.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/pattern-matching.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/pattern-matching.cs)
       .case (.name "Is Expression / When Clause / Property Pattern") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/pattern-matching-2.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/pattern-matching-2.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/pattern-matching-2.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/pattern-matching-2.cs)
 
     .section
       .title NULL
       .case (.name "Nullable Types") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/null-reference.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/null-reference.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/null-reference.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/null-reference.cs)
       .case (.name "Null Conditional") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/null-conditional.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/null-conditional.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/null-conditional.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/null-conditional.cs)
       .case (.name "Elvis Operator / Null Coalescing") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/null-coalescing.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/null-coalescing.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/null-coalescing.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/null-coalescing.cs)
       .case (.name "Generics, Out and Conditional") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/generic-conditional.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/generic-conditional.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/generic-conditional.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/generic-conditional.cs)
 
     .section
       .title "JSON / DYNAMIC"
       .case (.name "Dynamic") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/dynamic.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/dynamic.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/dynamic.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/dynamic.cs)
 
     .section
       .title "COROUTINES / TASKS"
       .case (.name "Async / Await") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/coroutines-tasks.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/coroutines-tasks.cs)
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/coroutines-tasks.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/coroutines-tasks.cs)
