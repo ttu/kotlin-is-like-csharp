@@ -4,6 +4,8 @@ html
   head
     title "Kotlin is like C#"
     meta (:charset utf-8)
+    meta (:name viewport)
+      :content "width=device-width, initial-scale=1"
     meta (:name description)
       :content "Kotlin vs C#. Compare the syntax of Kotlin and C# through short code examples.")
     link (:rel icon)
