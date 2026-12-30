@@ -251,15 +251,47 @@ val result = transform("hello", { x -> x.toUpperCase() })
 val result2 = transform("hello") { x -> x.toUpperCase() }</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>string Transform(string initial, Func&lt;string, string> f) => f(initial);
 
 var result = Transform("hello", x => x.ToUpper());
-// HELLO</code></pre></div></div></div><div class="case"><div class="name">Tuple Return</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun getGasPrices() = Triple(3.59, 3.69, 3.79)
+// HELLO</code></pre></div></div></div><div class="case"><div class="name">Tuple Return - Pair</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun divide(a: Int, b: Int) = Pair(a / b, a % b)
+
+val result = divide(17, 5)
+
+val (quotient, remainder) = divide(17, 5)
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>(int Quotient, int Remainder) Divide(int a, int b) => (a / b, a % b);
+
+var result = Divide(17, 5);
+
+var (quotient, remainder) = Divide(17, 5);
+</code></pre></div></div></div><div class="case"><div class="name">Tuple Return - Triple</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun getGasPrices() = Triple(3.59, 3.69, 3.79)
 
 val prices = getGasPrices()
 
-val (a, b, c) = getGasPrices()</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>(double a, double b, double c) GetGasPrices() => (3.59, 3.69, 3.79);
+val (a, b, c) = getGasPrices()
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>(double a, double b, double c) GetGasPrices() => (3.59, 3.69, 3.79);
 
 var result = GetGasPrices();
 
-var (a, b, c) = GetGasPrices();</code></pre></div></div></div></div><div class="section"><div class="title">COLLECTIONS</div><div class="case"><div class="name">Arrays</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val shoppingList = arrayOf("catfish", "water",
+var (a, b, c) = GetGasPrices();</code></pre></div></div></div><div class="case"><div class="name">Tuple Return - Data Class</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// Kotlin doesn't have tuples with 4 or more elements, use data classes
+data class Forecast(
+    val city: String,
+    val high: Int,
+    val low: Int,
+    val rainChance: Double
+)
+
+fun fetchForecast() = Forecast("Helsinki", 21, 13, 0.4)
+
+val forecast = fetchForecast()
+println(forecast.city)
+
+val (city, high, low, rainChance) = fetchForecast()
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>(string City, int High, int Low, double RainChance) FetchForecast() =>
+    ("Helsinki", 21, 13, 0.4);
+
+var forecast = FetchForecast();
+Console.WriteLine(forecast.City);
+
+var (city, high, low, rainChance) = FetchForecast();
+</code></pre></div></div></div></div><div class="section"><div class="title">COLLECTIONS</div><div class="case"><div class="name">Arrays</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>val shoppingList = arrayOf("catfish", "water",
     "tulips", "blue paint")
 shoppingList[1] = "bottle of water"
 </code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var shoppingList = new[] { "catfish", "water",
