@@ -98,3 +98,47 @@ body * {
     font-weight: 300;
     letter-spacing: 0.05em;
 }
+
+/* Stack the Kotlin and C# cards when they don't fit side by side */
+@media (max-width: 900px) {
+    body {
+        -webkit-text-size-adjust: 100%;
+        text-size-adjust: 100%;
+    }
+
+    .section {
+        padding: 2em 1em;
+    }
+
+    .title {
+        font-size: 1.8em;
+        letter-spacing: 0.1em;
+    }
+
+    .name {
+        font-size: 1.4em;
+        margin: 2em 0 1em;
+    }
+
+    .pair {
+        display: block;
+    }
+
+    .card {
+        width: auto;
+        margin: 0 auto 1.5em;
+    }
+
+    .code {
+        font-size: 1em;
+    }
+
+    /* Keep the ribbon clear of the header text */
+    #fork-me {
+        width: 80px;
+    }
+
+    .disclaimer {
+        padding: 0.6em 3em;
+    }
+}
