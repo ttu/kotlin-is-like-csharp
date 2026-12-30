@@ -762,9 +762,21 @@ var text = nb switch
     &lt; 1000 => "triple digits",
     _ => "for or more digits",
 };
-// double digits</code></pre></div></div></div><div class="case"><div class="name">Is Expression / When Clause / Property Pattern</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>// Not supported yet
-// https://youtrack.jetbrains.com/issue/KT-20004
-// http://openjdk.java.net/jeps/305</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var result = item switch
+// double digits</code></pre></div></div></div><div class="case"><div class="name">Is Expression / When Clause / Property Pattern</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">// Kotlin 2.2 supports guard conditions in when
+val result = when (item) {
+    is Square -> handle(item)
+    is Circle if item.radius &lt; 10 -> handleUnder10(item)
+    is Circle if item.radius == 20 -> handle20(item)
+    is Circle -> handle(item)
+    else -> throw Exception("Unknown shape")
+}
+
+// Same with if statements
+if (item is Square) {
+} else if (item is Circle && item.radius &lt; 10) {
+} else if (item is Circle && item.radius == 20) {
+} else if (item is Circle) {
+}</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code>var result = item switch
 {
     Square s => Handle(s),
     Circle { Radius: &lt; 10 } c => HandleUnder10(c),
