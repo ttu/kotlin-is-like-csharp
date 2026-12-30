@@ -603,7 +603,26 @@ public class Customer
 var customer = new Customer(1, "Sachin");
 
 var name = customer.Name;
-customer.Id = 2 // Error</code></pre></div></div></div><div class="case"><div class="name">Extensions / Extension Methods</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun MutableList&lt;Int>.swap(idx1: Int, idx2: Int) {
+customer.Id = 2 // Error</code></pre></div></div></div><div class="case"><div class="name">Copying Immutable Objects</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code class="kotlin">data class Customer(val id: Long, val name: String)
+
+val customer = Customer(1, "Sachin")
+
+// copy() returns a new object, the original doesn't change
+val updated = customer.copy(id = 2)
+
+println(customer) // Customer(id=1, name=Sachin)
+println(updated) // Customer(id=2, name=Sachin)
+</code></pre></div><div class="card"><div class="lang">C#</div><pre class="code"><code class="cs">// C# 9 records
+public record Customer(int Id, string Name);
+
+var customer = new Customer(1, "Sachin");
+
+// with returns a new object, the original doesn't change
+var updated = customer with { Id = 2 };
+
+Console.WriteLine(customer); // Customer { Id = 1, Name = Sachin }
+Console.WriteLine(updated); // Customer { Id = 2, Name = Sachin }
+</code></pre></div></div></div><div class="case"><div class="name">Extensions / Extension Methods</div><div class="pair"><div class="card"><div class="lang">Kotlin</div><pre class="code"><code>fun MutableList&lt;Int>.swap(idx1: Int, idx2: Int) {
     val tmp = this[idx1]
     this[idx1] = this[idx2]
     this[idx2] = tmp

@@ -142,6 +142,9 @@ html
       .case (.name "Immutable Data Class / Record") $ .pair
         .card (.lang Kotlin) $ pre.code $ code (@insert ./code/immutable-data-class.kt)
         .card (.lang C#) $ pre.code $ code (@insert ./code/immutable-data-class.cs)
+      .case (.name "Copying Immutable Objects") $ .pair
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/copying-immutable-objects.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/copying-immutable-objects.cs)
       .case (.name "Extensions / Extension Methods") $ .pair
         .card (.lang Kotlin) $ pre.code $ code (@insert ./code/extension-methods.kt)
         .card (.lang C#) $ pre.code $ code (@insert ./code/extension-methods.cs)
