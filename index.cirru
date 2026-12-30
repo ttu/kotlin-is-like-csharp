@@ -10,12 +10,10 @@ html
       :href https://kotlinlang.org/assets/images/favicon.ico
       :type image/x-icon
     link (:rel stylesheet)
-      :href https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.11.0/styles/github.min.css
+      :href https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/styles/github.min.css
     style (@insert css/style.css)
-    script (:src https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.11.0/highlight.min.js)
-    script (:src https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.11.0/languages/kotlin.min.js)
-    script (:src https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.11.0/languages/cs.min.js)
-    script "hljs.initHighlightingOnLoad();"
+    script (:src https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.13.0/highlight.min.js)
+    script "hljs.highlightAll();"
 
   body
     a (:target _blank)
