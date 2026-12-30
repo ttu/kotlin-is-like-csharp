@@ -79,9 +79,15 @@ html
       .case (.name "HOF - Function as Parameter") $ .pair
         .card (.lang Kotlin) $ pre.code $ code (@insert ./code/hof-parameter.kt)
         .card (.lang C#) $ pre.code $ code (@insert ./code/hof-parameter.cs)
-      .case (.name "Tuple Return") $ .pair
-        .card (.lang Kotlin) $ pre.code $ code (@insert ./code/tuple-return.kt)
-        .card (.lang C#) $ pre.code $ code (@insert ./code/tuple-return.cs)
+      .case (.name "Tuple Return - Pair") $ .pair
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/tuple-return-pair.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/tuple-return-pair.cs)
+      .case (.name "Tuple Return - Triple") $ .pair
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/tuple-return.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/tuple-return.cs)
+      .case (.name "Tuple Return - Data Class") $ .pair
+        .card (.lang Kotlin) $ pre.code $ code.kotlin (@insert ./code/tuple-return-data-class.kt)
+        .card (.lang C#) $ pre.code $ code.cs (@insert ./code/tuple-return-data-class.cs)
 
     .section
       .title COLLECTIONS
